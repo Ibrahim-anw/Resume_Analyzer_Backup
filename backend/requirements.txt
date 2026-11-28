@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+Flask
+flask-cors
+PyPDF2
+python-docx
+scikit-learn
+mysql-connector-python
+pillow
+python-dotenv
+sentence-transformers
+gunicorn
